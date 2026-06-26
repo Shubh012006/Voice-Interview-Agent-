@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "topic": "System Design",
+    "question": "Can you explain the difference between vertical scaling and horizontal scaling?",
+    "ideal_answer": "Vertical scaling (scaling up) means adding more power (CPU, RAM) to an existing machine. Horizontal scaling (scaling out) means adding more machines to your pool of resources. Horizontal scaling is generally preferred for large distributed systems because it's more cost-effective and provides better fault tolerance."
+  },
+  {
+    "id": 2,
+    "topic": "API Design",
+    "question": "What are the core principles of RESTful APIs?",
+    "ideal_answer": "REST principles include a client-server architecture, statelessness (each request contains all info needed), cacheability, a uniform interface (standard HTTP methods like GET, POST, PUT, DELETE), layered system, and stateless operations around resources identified by URIs."
+  },
+  {
+    "id": 3,
+    "topic": "Database Concepts",
+    "question": "What is the N+1 query problem and how do you solve it?",
+    "ideal_answer": "The N+1 query problem occurs when an ORM executes one database query to fetch a list of entities, and then 'N' additional queries to fetch a related entity for each item in the list. It is solved by using 'eager loading' (like JOINs) to fetch all related data in a single initial query."
+  },
+  {
+    "id": 4,
+    "topic": "Data Structures",
+    "question": "What is the time complexity of searching for an element in a Hash Map?",
+    "ideal_answer": "The average time complexity for searching in a Hash Map is O(1), constant time. However, in the worst-case scenario where many hash collisions occur, it can degrade to O(N), where N is the number of elements."
+  },
+  {
+    "id": 5,
+    "topic": "Concurrency",
+    "question": "What is a race condition in multi-threaded programming?",
+    "ideal_answer": "A race condition occurs when multiple threads access shared data concurrently, and at least one thread modifies it. The final result depends on the unpredictable timing of how threads are scheduled, leading to inconsistent or incorrect data. It is prevented using synchronization mechanisms like locks or mutexes."
+  },
+  {
+    "id": 6,
+    "topic": "Security",
+    "question": "How do you protect against SQL Injection attacks?",
+    "ideal_answer": "SQL injection is prevented by using parameterized queries or prepared statements, which ensure the database treats user input as data, not as executable code. ORMs typically handle this automatically. Input validation and sanitization are also good defense-in-depth practices."
+  },
+  {
+    "id": 7,
+    "topic": "Git & Version Control",
+    "question": "What is the difference between git merge and git rebase?",
+    "ideal_answer": "Git merge creates a new 'merge commit' that ties two histories together, preserving the exact history of both branches. Git rebase moves the feature branch's base to the tip of the main branch, rewriting commit history to create a clean, linear project history without merge commits."
+  },
+  {
+    "id": 8,
+    "topic": "Web Architecture",
+    "question": "What is the purpose of a Reverse Proxy?",
+    "ideal_answer": "A reverse proxy sits in front of backend servers and forwards client requests to those servers. Its purposes include load balancing, SSL termination, caching static content, hiding the internal network structure for security, and preventing DDoS attacks."
+  },
+  {
+    "id": 9,
+    "topic": "Testing",
+    "question": "What is the difference between Unit Testing and Integration Testing?",
+    "ideal_answer": "Unit testing verifies that individual, isolated components or functions work correctly on their own, often using mocks for dependencies. Integration testing verifies that different components or services work together correctly when combined, testing the interfaces between them."
+  },
+  {
+    "id": 10,
+    "topic": "Behavioral",
+    "question": "Tell me about a time you had a disagreement with a team member on a technical decision. How did you resolve it?",
+    "ideal_answer": "The ideal answer should use the STAR method (Situation, Task, Action, Result). It should demonstrate active listening, focusing on data and trade-offs rather than emotions, seeking compromise or consensus, and prioritizing the project's success over personal ego."
+  }
+]
